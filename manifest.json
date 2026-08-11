@@ -1,0 +1,38 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "Vampirism BP",
+		"description": "Port of the Vampirism Mod from java | Vampirism Behavior Pack by Samster3011",
+		"uuid": "e6a2cd24-8d90-4aa5-890c-618c17d8ff30",
+		"version": [0, 0, 1],
+		"min_engine_version": [1, 18, 0]
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "ff0a9853-27a7-42ab-80da-d271a39f29e8",
+			"version": [0, 0, 1]
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "4158e87b-bd80-49a1-a8fd-0c2486e2a145",
+			"version": [1, 0, 0],
+			"entry": "scripts/scriptsload.js"
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "26702e63-643b-4643-8428-efdee0d47d0c",
+			"version": [0, 0, 1]
+		},
+		{
+			"module_name": "@minecraft/server",
+			"version": "beta"
+		},
+		{
+			"module_name": "@minecraft/server-ui",
+			"version": "2.1.0"
+		}
+	]
+}
