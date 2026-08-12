@@ -34,5 +34,11 @@
 			"module_name": "@minecraft/server-ui",
 			"version": "2.1.0"
 		}
-	]
+	],
+	"metadata": {
+		"generated_with": {
+			"blockbench_item_wizard": ["1.2.4"],
+			"blockbench_block_wizard": ["1.7.0"]
+		}
+	}
 }
